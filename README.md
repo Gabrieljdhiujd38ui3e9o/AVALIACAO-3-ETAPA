@@ -9,10 +9,13 @@
  Para manter os treinos e registros salvos mesmo após fechar e reabrir o aplicativo, a persistência local foi implementada com **AsyncStorage** em `src/storage/storage.ts`. Além de React Native, TypeScript e Expo, o projeto utiliza as bibliotecas adicionais `@react-native-async-storage/async-storage`, `expo-image-picker`, `expo-local-authentication`, `@react-navigation/native`, `@react-navigation/bottom-tabs`, `react-native-screens`, `react-native-safe-area-context` e `@expo/vector-icons`.
  
  ## Como executar
- 
+
 ```bash
 git clone https://github.com/Gabrieljdhiujd38ui3e9o/AVALIACAO-3-ETAPA.git
 cd AVALIACAO-3-ETAPA
 npm install
 npx expo start
 ```
+## Demonstração
+
+Link do vídeo de demonstração: <https://drive.google.com/file/d/1yh1Snw173UwwX5Sy954MEeCro3V-36NJ/view?usp=sharing>
